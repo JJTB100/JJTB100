@@ -2,7 +2,7 @@
 ---
 # Hi there👋 I'm Jonathan Broster
 <p>
-  A second-year Computer Science student at the University of York.
+  A Computer Science student at the University of York.
 </p>
 
 ---
